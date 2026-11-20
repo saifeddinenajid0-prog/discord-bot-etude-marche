@@ -1,0 +1,8 @@
+# Secrets : ne jamais versionner
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
