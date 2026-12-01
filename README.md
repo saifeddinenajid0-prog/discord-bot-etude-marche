@@ -2,7 +2,7 @@
 
 Bot Discord qui aide à évaluer un produit avant de le vendre au Maroc. Il utilise des **slash commands** et un modèle de langage (API OpenAI) pour estimer la rareté, l'équilibre offre/demande et l'opportunité business d'un produit.
 
-> Projet personnel · Auteur : *Saifeddine Najid*
+> Projet réalisé à deux · Auteurs : *Saifeddine Najid* et *Mohamed Amine Habach*
 
 ![Démo de la commande /rarity](demo-rarity.png)
 
